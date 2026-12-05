@@ -43,3 +43,9 @@ no `.vercel/` linkage exists locally yet — link before any redeploy).
 
 There is no `images/` directory here on purpose. A redeploy from this
 directory would need the image library (271 files) plus a Vercel link.
+
+---
+
+## license
+
+wtfpl v2 — see `LICENSE`.
